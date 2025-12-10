@@ -1,0 +1,40 @@
+# Support Vector Machine (SVM) Tutorial – Machine Learning Coursework
+
+This repository contains a complete tutorial demonstrating how to use Support Vector Machines (SVM) for binary classification. 
+---
+
+## 📘 Overview
+
+This project explains:
+- What SVMs are and how they work
+- Key concepts such as margins, support vectors, hyperplanes and kernels
+- RBF kernel implementation
+- Data scaling and preprocessing
+- Decision boundary visualisation
+- Model evaluation with precision, recall and F1-score
+
+The accompanying Jupyter notebook includes:
+- Data upload method for local file users
+- Full reproducible SVM code
+- Clean, commented implementation
+- Plots generated using Matplotlib
+
+---
+
+## 🧠 Files Included
+
+| File | Description |
+|------|-------------|
+| `svm_tutorial.ipynb` | Full Google Colab notebook with code, visualisations, outputs |
+| `data/Social_Network_Ads.csv` | Dataset (optional) |
+| `README.md` | Explanation of the project, instructions and details |
+
+---
+
+## 📂 Dataset
+
+If using Google Colab, upload your local CSV file using:
+
+```python
+from google.colab import files
+uploaded = files.upload()
